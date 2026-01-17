@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Jurídico Dra. Fleitas Nadia Inés | Asesoramiento Legal Integral</title>
+    <meta name="description" content="Estudio Jurídico Dra. Fleitas Nadia Inés. Buffet de abogados especialistas en Asesoramiento Jurídico Integral en materia civil, penal y laboral.">
+    <meta property="og:image" content="https://i.imgur.com/FbzHy6g.png">
+    <link rel="icon" href="./favicon.png" type="image/png">
+
+    <link rel="icon" type="image/png" href="./logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            overflow-x: hidden;
+            max-width: 100%;
+        }
+
+        :root {
+            --color-primary: #c2a058;
+            --color-dark: #0e0e0c;
+            --color-white: #ffffff;
+            --color-light: #f8f8f8;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--color-dark);
+            overflow-x: hidden;
+            background: var(--color-white);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            background: transparent;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        header.scrolled {
+            background: var(--color-dark);
+            box-shadow: 0 2px 10px rgba(14, 14, 12, 0.3);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-container img {
+            height: 120px;
+            width: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--color-white);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+            text-transform: uppercase;
+        }
+
+        header.scrolled .nav-links a {
+            color: var(--color-white);
+        }
+
+        .nav-links a:hover {
+            color: var(--color-primary);
+        }
+
+        .cta-nav {
+            background: var(--color-primary);
+            color: var(--color-dark) !important;
+            padding: 12px 28px;
+            border-radius: 0;
+            font-weight: 700;
+            transition: all 0.3s;
+            border: 2px solid var(--color-primary);
+        }
+
+        .cta-nav:hover {
+            background: transparent;
+            color: var(--color-primary) !important;
+            transform: translateY(-2px);
+        }
+
+        header.scrolled .cta-nav:hover {
+            color: var(--color-white) !important;
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+            position: relative;
+            width: 28px;
+            height: 22px;
+        }
+
+        .menu-toggle span {
+            width: 28px;
+            height: 2px;
+            background: var(--color-white);
+            transition: all 0.3s ease;
+            position: absolute;
+        }
+
+        .menu-toggle span:nth-child(1) {
+            top: 0;
+        }
+
+        .menu-toggle span:nth-child(2) {
+            top: 10px;
+        }
+
+        .menu-toggle span:nth-child(3) {
+            top: 20px;
+        }
+
+        .menu-toggle.active span:nth-child(1) {
+            top: 10px;
+            transform: rotate(45deg);
+        }
+
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .menu-toggle.active span:nth-child(3) {
+            top: 10px;
+            transform: rotate(-45deg);
+        }
+
+        header.scrolled .menu-toggle span {
+            background: var(--color-white);
+        }
+
+        .menu-toggle.active span {
+            background: var(--color-dark) !important;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 100px 40px 160px;
+            background: var(--color-dark);
+            position: relative;
+            overflow: hidden;
+            min-height: 117vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1920&q=80') center/cover no-repeat;
+            filter: grayscale(100%);
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 3;
+        }
+
+        .hero h1 {
+            font-size: 62px;
+            color: var(--color-white);
+            margin-bottom: 25px;
+            line-height: 1.1;
+            font-weight: 700;
+        }
+
+        .hero .subtitle {
+            font-size: 24px;
+            color: var(--color-primary);
+            margin-bottom: 30px;
+            line-height: 1.4;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 45px;
+            line-height: 1.8;
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 18px 40px;
+            border-radius: 0;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .btn-primary {
+            background: var(--color-primary);
+            color: var(--color-dark);
+        }
+
+        .btn-primary:hover {
+            background: var(--color-white);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(194, 160, 88, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--color-white);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--color-primary);
+            color: var(--color-dark);
+            transform: translateY(-2px);
+        }
+
+        /* SECTION GENERAL STYLES */
+        section {
+            padding: 120px 40px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-divider {
+            width: 60px;
+            height: 3px;
+            background: var(--color-primary);
+            margin: 0 auto 20px;
+        }
+
+        .section-label {
+            font-size: 14px;
+            color: var(--color-primary);
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .section-header h2 {
+            font-size: 48px;
+            color: var(--color-dark);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .section-description {
+            font-size: 18px;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* SERVICIOS SECTION */
+        .servicios {
+            background: var(--color-white);
+        }
+
+        .servicios-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .servicio-card {
+            background: var(--color-light);
+            padding: 50px 35px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .servicio-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--color-primary);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .servicio-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .servicio-card:hover {
+            border-color: var(--color-primary);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(194, 160, 88, 0.2);
+        }
+
+        .servicio-icon {
+            font-size: 50px;
+            color: var(--color-primary);
+            margin-bottom: 25px;
+        }
+
+        .servicio-card h3 {
+            font-size: 24px;
+            color: var(--color-dark);
+            margin-bottom: 15px;
+        }
+
+        .servicio-card p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .servicio-list {
+            list-style: none;
+            text-align: left;
+        }
+
+        .servicio-list li {
+            padding: 8px 0;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .servicio-list i {
+            color: var(--color-primary);
+            font-size: 10px;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            background: var(--color-dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=1920&q=80') center/cover no-repeat;
+            filter: grayscale(100%);
+            opacity: 0.1;
+            z-index: 0;
+        }
+
+        .about > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .about .section-divider {
+            background: var(--color-primary);
+        }
+
+        .about .section-label {
+            color: var(--color-primary);
+        }
+
+        .about .section-header h2 {
+            color: var(--color-white);
+        }
+
+        .about .section-description {
+            color: rgba(255,255,255,0.8);
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-content p {
+            font-size: 18px;
+            color: rgba(255,255,255,0.9);
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .feature-item {
+            text-align: center;
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--color-primary);
+            color: var(--color-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin: 0 auto 20px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover .feature-icon {
+            transform: scale(1.1);
+            box-shadow: 0 10px 30px rgba(194, 160, 88, 0.4);
+        }
+
+        .feature-item h3 {
+            font-size: 20px;
+            color: var(--color-white);
+            margin-bottom: 10px;
+        }
+
+        .feature-item p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* BENEFICIOS SECTION */
+        .beneficios {
+            background: var(--color-white);
+        }
+
+        .beneficios-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .beneficio-card {
+            text-align: center;
+            padding: 40px 30px;
+        }
+
+        .beneficio-icon {
+            width: 90px;
+            height: 90px;
+            background: var(--color-primary);
+            color: var(--color-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 25px;
+            transition: all 0.3s ease;
+        }
+
+        .beneficio-card:hover .beneficio-icon {
+            transform: scale(1.1);
+            box-shadow: 0 10px 30px rgba(194, 160, 88, 0.3);
+        }
+
+        .beneficio-card h3 {
+            font-size: 20px;
+            color: var(--color-dark);
+            margin-bottom: 15px;
+        }
+
+        .beneficio-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* CTA SECTION */
+        .cta-section {
+            background: linear-gradient(135deg, var(--color-primary) 0%, #a88940 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=1920&q=80') center/cover no-repeat;
+            filter: grayscale(100%);
+            opacity: 0.2;
+            z-index: 0;
+        }
+
+        .cta-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(194, 160, 88, 0.51) 0%, rgba(168, 137, 64, 0.51) 100%);
+            z-index: 1;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .cta-content h2 {
+            font-size: 48px;
+            color: var(--color-dark);
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+
+        .cta-content p {
+            font-size: 20px;
+            color: rgba(14,14,12,0.9);
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .cta-content .btn-primary {
+            background: var(--color-dark);
+            color: var(--color-white);
+        }
+
+        .cta-content .btn-primary:hover {
+            background: var(--color-white);
+            color: var(--color-dark);
+        }
+
+        /* CONTACTO SECTION */
+        .contacto {
+            background: var(--color-light);
+        }
+
+        .contacto-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+        }
+
+        .contacto-info h3 {
+            font-size: 32px;
+            color: var(--color-dark);
+            margin-bottom: 20px;
+        }
+
+        .contacto-info > p {
+            color: #666;
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--color-primary);
+            color: var(--color-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .info-content strong {
+            display: block;
+            color: var(--color-dark);
+            font-weight: 700;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .info-content span,
+        .info-content a {
+            color: #666;
+            text-decoration: none;
+            display: block;
+            line-height: 1.6;
+        }
+
+        .info-content a:hover {
+            color: var(--color-primary);
+        }
+
+        .contacto-form {
+            background: var(--color-white);
+            padding: 50px 45px;
+            box-shadow: 0 10px 40px rgba(14, 14, 12, 0.1);
+        }
+
+        .contacto-form h3 {
+            font-size: 32px;
+            color: var(--color-dark);
+            margin-bottom: 35px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--color-dark);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 18px;
+            border: 1px solid #ddd;
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            background: var(--color-white);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(194, 160, 88, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 18px;
+            background: var(--color-primary);
+            color: var(--color-dark);
+            border: none;
+            border-radius: 0;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .form-submit:hover {
+            background: var(--color-dark);
+            color: var(--color-white);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(194, 160, 88, 0.3);
+        }
+
+        /* MAPA SECTION */
+        .mapa-section {
+            padding: 0;
+            background: var(--color-light);
+        }
+
+        .mapa-container {
+            width: 100%;
+            height: 500px;
+        }
+
+        .mapa-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--color-dark);
+            color: rgba(255,255,255,0.8);
+            padding: 80px 40px 40px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto 50px;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 60px;
+        }
+
+        .footer-logo {
+            margin-bottom: 25px;
+        }
+
+        .footer-logo img {
+            height: 135px;
+        }
+
+        .footer-about p {
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: rgba(255,255,255,0.7);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(194, 160, 88, 0.2);
+            color: var(--color-primary);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 16px;
+        }
+
+        .social-link:hover {
+            background: var(--color-primary);
+            color: var(--color-dark);
+            transform: translateY(-3px);
+        }
+
+        .footer-links h4 {
+            color: var(--color-white);
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--color-white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: var(--color-primary);
+            transform: translateX(5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.6);
+            font-size: 14px;
+        }
+
+        .footer-bottom a {
+            color: var(--color-white);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .footer-bottom a:hover {
+            color: var(--color-primary);
+        }
+
+        /* WHATSAPP FLOAT */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            color: var(--color-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            text-decoration: none;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .whatsapp-float:hover {
+            background: #20ba5a;
+            transform: scale(1.15);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 968px) {
+            nav {
+                justify-content: center;
+                padding: 30px 20px;
+                position: relative;
+            }
+
+            .logo-container img {
+                height: 105px;
+            }
+
+            .menu-toggle {
+                position: absolute;
+                right: 20px;
+                top: 50%;
+                transform: translateY(-50%);
+                display: flex;
+                z-index: 1002;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                height: 100vh;
+                width: 100%;
+                max-width: 400px;
+                background: var(--color-dark);
+                flex-direction: column;
+                justify-content: center;
+                padding: 40px;
+                transition: right 0.3s ease;
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .nav-links a {
+                color: var(--color-white) !important;
+                font-size: 18px;
+                text-align: center;
+            }
+
+            header.scrolled .nav-links a {
+                color: var(--color-white) !important;
+            }
+
+            .nav-links .cta-nav {
+                background: var(--color-primary) !important;
+                color: var(--color-dark) !important;
+                border-color: var(--color-primary) !important;
+            }
+
+            header.scrolled .nav-links .cta-nav {
+                background: var(--color-primary) !important;
+                color: var(--color-dark) !important;
+            }
+
+            .menu-toggle.active span {
+                background: var(--color-white) !important;
+            }
+
+            .hero {
+                padding: 140px 20px 90px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero .subtitle {
+                font-size: 18px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                text-align: center;
+                justify-content: center;
+            }
+
+            section {
+                padding: 90px 20px;
+            }
+
+            .section-header h2 {
+                font-size: 32px;
+            }
+
+            .section-description {
+                font-size: 16px;
+            }
+
+            .servicios-grid,
+            .beneficios-grid,
+            .about-features {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .servicio-card,
+            .beneficio-card {
+                text-align: center;
+            }
+
+            .servicio-list {
+                display: inline-block;
+                text-align: left;
+            }
+
+            .contacto-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .contacto-form {
+                order: 1;
+            }
+
+            .contacto-form h3 {
+                text-align: center;
+            }
+
+            .contacto-info {
+                order: 2;
+                text-align: center;
+            }
+
+            .info-item {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .form-group label {
+                text-align: center;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .footer-logo img {
+                margin: 0 auto;
+                display: block;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+
+            .cta-content h2 {
+                font-size: 32px;
+            }
+
+            .cta-content p {
+                font-size: 16px;
+            }
+
+            .mapa-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header id="header">
+        <nav>
+            <div class="logo-container">
+                <img src="./logo.png" alt="Dra. Fleitas Nadia Inés">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">INICIO</a></li>
+                <li><a href="#servicios">SERVICIOS</a></li>
+                <li><a href="#nosotros">NOSOTROS</a></li>
+                <li><a href="#beneficios">VENTAJAS</a></li>
+                <li><a href="#contacto" class="cta-nav">CONSULTAR</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>ESTUDIO JURÍDICO<br>DRA. FLEITAS NADIA INÉS</h1>
+            <p class="subtitle">Asesoramiento Jurídico Integral</p>
+            <p>Buffet de abogados especialistas en Asesoramiento Jurídico Integral en materia civil, penal y laboral. Resolvemos tus dudas con profesionalismo, compromiso y dedicación.</p>
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn-primary">
+                    <i class="fas fa-gavel"></i>
+                    CONSULTAR AHORA
+                </a>
+                <a href="#servicios" class="btn-secondary">
+                    <i class="fas fa-balance-scale"></i>
+                    NUESTROS SERVICIOS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="servicios" id="servicios">
+        <div class="section-header">
+            <div class="section-divider"></div>
+            <div class="section-label">Áreas de Práctica</div>
+            <h2>Nuestros Servicios</h2>
+            <p class="section-description">Asesoramiento legal integral en las principales áreas del derecho para proteger tus intereses</p>
+        </div>
+        <div class="servicios-grid">
+            <div class="servicio-card">
+                <div class="servicio-icon">
+                    <i class="fas fa-file-contract"></i>
+                </div>
+                <h3>Derecho Civil</h3>
+                <p>Asesoramiento completo en asuntos civiles que afectan tu patrimonio y relaciones contractuales.</p>
+                <ul class="servicio-list">
+                    <li><i class="fas fa-check"></i> Contratos civiles</li>
+                    <li><i class="fas fa-check"></i> Ejecución de contratos</li>
+                    <li><i class="fas fa-check"></i> Daños y perjuicios</li>
+                    <li><i class="fas fa-check"></i> Derecho sucesorio</li>
+                    <li><i class="fas fa-check"></i> Amparos y medidas</li>
+                </ul>
+            </div>
+
+            <div class="servicio-card">
+                <div class="servicio-icon">
+                    <i class="fas fa-gavel"></i>
+                </div>
+                <h3>Derecho Penal</h3>
+                <p>Defensa integral en causas penales, protegiendo tus derechos en todas las etapas del proceso.</p>
+                <ul class="servicio-list">
+                    <li><i class="fas fa-check"></i> Defensa penal</li>
+                    <li><i class="fas fa-check"></i> Asesoramiento en denuncias</li>
+                    <li><i class="fas fa-check"></i> Representación judicial</li>
+                    <li><i class="fas fa-check"></i> Recursos de apelación</li>
+                    <li><i class="fas fa-check"></i> Mediación penal</li>
+                </ul>
+            </div>
+
+            <div class="servicio-card">
+                <div class="servicio-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Derecho Laboral</h3>
+                <p>Gestión integral de conflictos laborales tanto para empleados como empleadores.</p>
+                <ul class="servicio-list">
+                    <li><i class="fas fa-check"></i> Reclamos laborales</li>
+                    <li><i class="fas fa-check"></i> Despidos injustificados</li>
+                    <li><i class="fas fa-check"></i> Accidentes de trabajo</li>
+                    <li><i class="fas fa-check"></i> Revisión de contratos</li>
+                    <li><i class="fas fa-check"></i> Negociación colectiva</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="nosotros">
+        <div class="section-header">
+            <div class="section-divider"></div>
+            <div class="section-label">Quiénes Somos</div>
+            <h2>Sobre Nosotros</h2>
+            <p class="section-description">Buffet de abogados comprometidos con la excelencia en el asesoramiento legal</p>
+        </div>
+        <div class="about-content">
+            <p>En el Estudio Jurídico Dra. Fleitas Nadia Inés ofrecemos un servicio integral de asesoramiento legal en las principales áreas del derecho. Nuestro compromiso es brindar soluciones efectivas y personalizadas para cada cliente.</p>
+            <p>Contamos con un equipo de profesionales especializados que trabajan coordinadamente para garantizar la mejor defensa de tus intereses, combinando experiencia, dedicación y un profundo conocimiento del marco legal.</p>
+
+            <div class="about-features">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Experiencia</h3>
+                    <p>Años de trayectoria respaldando a nuestros clientes</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Compromiso</h3>
+                    <p>Dedicación total a cada caso que asumimos</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Profesionalismo</h3>
+                    <p>Asesoramiento legal de máxima calidad</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="beneficios" id="beneficios">
+        <div class="section-header">
+            <div class="section-divider"></div>
+            <div class="section-label">Por Qué Elegirnos</div>
+            <h2>Nuestras Ventajas</h2>
+            <p class="section-description">Características que nos distinguen en la atención legal de nuestros clientes</p>
+        </div>
+        <div class="beneficios-grid">
+            <div class="beneficio-card">
+                <div class="beneficio-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <h3>Atención Personalizada</h3>
+                <p>Tratamiento individual de cada caso con dedicación exclusiva y seguimiento constante.</p>
+            </div>
+            <div class="beneficio-card">
+                <div class="beneficio-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>Disponibilidad</h3>
+                <p>Horarios flexibles y atención inmediata para resolver tus consultas legales.</p>
+            </div>
+            <div class="beneficio-card">
+                <div class="beneficio-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h3>Comunicación Clara</h3>
+                <p>Explicación transparente de cada etapa del proceso legal en términos comprensibles.</p>
+            </div>
+            <div class="beneficio-card">
+                <div class="beneficio-icon">
+                    <i class="fas fa-users-cog"></i>
+                </div>
+                <h3>Equipo Especializado</h3>
+                <p>Profesionales expertos en cada área del derecho trabajando coordinadamente.</p>
+            </div>
+            <div class="beneficio-card">
+                <div class="beneficio-icon">
+                    <i class="fas fa-file-signature"></i>
+                </div>
+                <h3>Estrategia Legal</h3>
+                <p>Plan de acción definido desde el inicio para la mejor defensa de tus intereses.</p>
+            </div>
+            <div class="beneficio-card">
+                <div class="beneficio-icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+                <h3>Ética Profesional</h3>
+                <p>Compromiso con los más altos estándares de práctica legal y confidencialidad.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>¿Necesitás Asesoramiento Legal?</h2>
+            <p>No esperes más. Contactanos ahora y obtené la orientación profesional que tu caso requiere.</p>
+            <a href="tel:3704012356" class="btn-primary" target="_blank">
+                <i class="fas fa-phone"></i>
+                LLAMAR AHORA
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="contacto">
+        <div class="section-header">
+            <div class="section-divider"></div>
+            <div class="section-label">Contacto</div>
+            <h2>Ponete en Contacto</h2>
+            <p class="section-description">Estamos disponibles para atender tu consulta y brindarte la mejor solución legal</p>
+        </div>
+        <div class="contacto-container">
+            <div class="contacto-info">
+                <h3>Información de Contacto</h3>
+                <p>No dudes en comunicarte. Respondemos todas las consultas a la brevedad.</p>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="info-content">
+                        <strong>Teléfono</strong>
+                        <a href="tel:3704012356">3704-012356</a>
+                        <span>Lunes a viernes: 7:30-13:00 / 16:00-19:00</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <strong>Redes Sociales</strong>
+                        <a href="https://www.instagram.com/estudio_19_/" target="_blank">Instagram</a>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <strong>Ubicación</strong>
+                        <span>España N°66 / Piso 9 / Oficina 94</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contacto-form">
+                <h3>Enviá tu Consulta</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Contanos tu consulta</label>
+                        <textarea id="mensaje" name="mensaje" required></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">ENVIAR CONSULTA</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA -->
+    <section class="mapa-section">
+        <div class="mapa-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3405.7!2d-58.831!3d-27.469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDI4JzA4LjQiUyA1OMKwNDknNTEuNiJX!5e0!3m2!1ses!2sar!4v1234567890"
+                allowfullscreen=""
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <img src="./logo.png" alt="Dra. Fleitas Nadia Inés">
+                </div>
+                <p>Estudio Jurídico Dra. Fleitas Nadia Inés. Buffet de abogados especialistas en Asesoramiento Jurídico Integral en materia civil, penal y laboral.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/estudio_19_/" target="_blank" aria-label="Instagram" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="tel:3704012356" aria-label="Teléfono" class="social-link">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#beneficios">Ventajas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Áreas Legales</h4>
+                <ul>
+                    <li><a href="#servicios">Derecho Civil</a></li>
+                    <li><a href="#servicios">Derecho Penal</a></li>
+                    <li><a href="#servicios">Derecho Laboral</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Estudio Jurídico Dra. Fleitas Nadia Inés - Todos los derechos reservados<br>Desarrollado por <a href="https://www.instagram.com/sageedev/" target="_blank" rel="noopener">@sageeDev</a></p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/5493704012356?text=Hola,%20necesito%20asesoramiento%20legal" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // MENU TOGGLE
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Cerrar menú al hacer click en un enlace
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // SMOOTH SCROLL
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 100;
+                    const elementPosition = target.offsetTop;
+                    const offsetPosition = elementPosition - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // FORM SUBMISSION
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nombre = document.getElementById('nombre').value;
+            const telefono = document.getElementById('telefono').value;
+            const mensaje = document.getElementById('mensaje').value;
+            
+            const whatsappMessage = `Hola, mi nombre es ${nombre}. ${mensaje}`;
+            const whatsappURL = `https://wa.me/5493704012356?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            window.open(whatsappURL, '_blank');
+            
+            // Limpiar formulario
+            this.reset();
+        });
+
+        // HEADER SCROLL EFFECT
+        const header = document.getElementById('header');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
